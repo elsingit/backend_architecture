@@ -34,11 +34,7 @@ async function start() {
                 const emoji = randomEmote();
                 let emojiCount = randomBetween(10, 40);
                 for (let i = 0; i < emojiCount; i++) {
-<<<<<<< HEAD
                     const msg = JSON.stringify({emoji, timestamp: Date.now() });
-=======
-                    const msg = JSON.stringify({ emoji, timestamp: Date.now() });
->>>>>>> b86a112ad2c0a6dee5ad111e47e3d3aed13d42c1
                     channel.publish(EXCHANGE, '', Buffer.from(msg));
                     console.log(`[Generator] Sent: ${emoji}`);
                     await sleep(randomBetween(50, 200));
